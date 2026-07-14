@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anido - Premium AI Pathology LIMS Software</title>
+
+    <!-- Link to custom stylesheets and material icons -->
+    <link href="style.css?v=1.0.8" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Atmospheric background glows for modern SaaS depth (Section 2 - Colors) -->
+    <div class="glow-backdrop glow-blue glow-float glow-large" style="top: 10%; left: 10%; width: 600px; height: 600px;"></div>
+    <div class="glow-backdrop glow-indigo glow-float" style="top: 40%; right: 5%; width: 700px; height: 700px;"></div>
+    <div class="glow-backdrop glow-blue glow-float" style="bottom: 15%; left: 5%; width: 650px; height: 650px;"></div>
+
+    <!-- Mobile Hamburger Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay">
+        <button class="mobile-menu-close" id="mobileMenuClose">
+            <span class="material-icons">close</span>
+        </button>
+        <a href="#features">Features</a>
+        <a href="#ai-demo">AI Analyzer</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#" class="contact-trigger">Contact</a>
+        <a href="#" class="trigger-modal">Book Live Demo</a>
+    </div>
+
+    <!-- Combined Navigation and Hero Section from Custom Design -->
+    <div class="custom-hero-wrapper">
+        <!-- Glowing background decoration matching the screenshot -->
+        <div class="glow-backdrop glow-indigo glow-float glow-large" style="top: 25%; left: 50%; transform: translate(-50%, -50%); width: 900px; height: 600px; background: radial-gradient(circle, rgba(140, 69, 255, 0.18) 0%, rgba(99, 102, 241, 0.05) 50%, transparent 100%); filter: blur(80px); opacity: 1;"></div>
+
+        <!-- 1. Header Navigation Row (Sticky/Fixed) -->
+        <header class="site-header" id="siteHeader">
+            <div class="header-nav-row">
+                <!-- Logo with glowing purple orb as shown in the screenshot -->
+                <a href="index.html" class="logo-link" aria-label="Reload page">
+                    <img class="logo-image" src="assets/logo.svg" alt="Anido Logo">
+                </a>
+                
+                <!-- Center Menu Links (Pill Style) -->
+                <div class="center-menu-pill">
+                    <div>
+                        <a href="#features">Features</a>
+                        <div class="menu-chevron">
+                            <span class="material-icons">keyboard_arrow_down</span>
+                        </div>
+                    </div>
+                    <a href="#ai-demo">Developers</a>
+                    <div>
+                        <a href="#pricing">Pricing</a>
+                        <div class="menu-chevron">
+                            <span class="material-icons">keyboard_arrow_down</span>
+                        </div>
+                    </div>
+                    <a href="#faq">Blog</a>
+                    <a href="#" class="contact-trigger">Contact</a>
+                </div>
+
+                <!-- Right Actions Button (Join waitlist) -->
+                <div class="right-waitlist-box">
+                    <a class="trigger-modal waitlist-btn">Join waitlist</a>
+                </div>
+
+                <!-- Hamburger Button for Mobile Responsiveness -->
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" style="background: none; border: none; color: white; cursor: pointer;">
+                    <span class="material-icons">menu</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- 2. Hero Content Section -->
+        <div class="hero-elements-column">
+            
+            <!-- Top Software Badge (NEW) placed ABOVE header title as in screenshot -->
+            <div class="custom-pill-badge">
+                <span class="badge-tag">NEW</span>
+                <span class="badge-text">India's Smartest AI Pathology Software</span>
+            </div>
+
+            <!-- Title & Description Info -->
+            <div class="flex flex-col items-center gap-4" style="display: flex; flex-direction: column; align-items: center; width: 100%;">
+                <h1 class="custom-hero-heading">
+                    Manage Your Entire Laboratory<br><span class="gradient-text">Faster, Smarter with AI</span>
+                </h1>
+                <p class="custom-hero-desc">
+                    Streamline patient registration, automate billing, generate precise reports,<br>and gain deep clinical insights with our all-in-one AI-powered LIMS platform.
+                </p>
+                
+                <!-- Hero Action Buttons -->
+                <div class="hero-buttons-row">
+                    <a class="trigger-modal hero-btn">
+                        <span class="hero-btn-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 3v12"></path>
+                                <path d="M7 8l5 5 5-5"></path>
+                                <path d="M5 16v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2"></path>
+                            </svg>
+                        </span>
+                        <span>Download for windows</span>
+                    </a>
+                    <a class="trigger-modal hero-btn">
+                        <span class="hero-btn-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                                <path d="M16 2v4"></path>
+                                <path d="M8 2v4"></path>
+                                <path d="M3 10h18"></path>
+                            </svg>
+                        </span>
+                        <span>Book Demo</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Glow Interactive Dashboard Frame - matching screenshot tall structure and purple bottom fade -->
+            <div class="custom-media-container-outer">
+                <div class="mockup-glow-back"></div>
+                <div class="custom-media-container">
+                    <!-- Internal background aura -->
+                    <div class="glow-backdrop glow-indigo glow-soft glow-float" style="top: 0; width: 800px; height: 400px; opacity: 0.45; filter: blur(100px); position: absolute;"></div>
+                    <img src="assets/dashboard.png" 
+                         alt="Anido Intelligent Dashboard Preview" 
+                         class="w-full object-cover object-top opacity-90"
+                         style="width: 100%; height: 100%; object-fit: contain; object-position: top; opacity: 0.9; mask-image: linear-gradient(to bottom, black 75%, transparent 100%); -webkit-mask-image: linear-gradient(to bottom, black 75%, transparent 100%);">
+                </div>
+
+                <!-- Floating Element 1: AI Diagnostics (Left) -->
+                <div class="floating-badge-card float-left-card">
+                    <div class="badge-icon-container theme-indigo">
+                        <span class="material-icons">biotech</span>
+                    </div>
+                    <div class="badge-info-container">
+                        <span class="badge-label">AI Diagnostics</span>
+                        <span class="badge-value">99.8%</span>
+                    </div>
+                </div>
+
+                <!-- Floating Element 2: Live Lab Load (Right) -->
+                <div class="floating-badge-card float-right-card">
+                    <div class="badge-icon-container theme-violet">
+                        <span class="material-icons">analytics</span>
+                    </div>
+                    <div class="badge-info-container">
+                        <span class="badge-label">Live Lab Load</span>
+                        <span class="badge-value">1,482</span>
+                    </div>
+                </div>
+
+                <!-- Floating Element 3: Total Patients (Top Right - Matches Screenshot) -->
+                <div class="floating-badge-card float-top-right-card">
+                    <div class="badge-icon-container theme-green">
+                        <span class="material-icons">people</span>
+                    </div>
+                    <div class="badge-info-container">
+                        <span class="badge-label">Total Patients</span>
+                        <span class="badge-value">1,248</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. Social Proof Section -->
+    <section class="social-proof">
+        <div class="container">
+            <h3 class="label-sm social-title">Trusted by 500+ Pathology Laboratories Across India</h3>
+            <div class="social-grid">
+                <div class="partner-logo">
+                    <span class="material-icons text-gradient-primary">science</span>
+                    <span>LabCorp Diagnostics</span>
+                </div>
+                <div class="partner-logo">
+                    <span class="material-icons text-gradient-primary">biotech</span>
+                    <span>PathCare Labs</span>
+                </div>
+                <div class="partner-logo">
+                    <span class="material-icons text-gradient-primary">medical_services</span>
+                    <span>MedTest Centers</span>
+                </div>
+                <div class="partner-logo">
+                    <span class="material-icons text-gradient-primary">local_hospital</span>
+                    <span>Apex Diagnostics</span>
+                </div>
+                <div class="partner-logo">
+                    <span class="material-icons text-gradient-primary">healing</span>
+                    <span>LifePath Laboratory</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Interactive AI Pathology Scanner Demo -->
+    <section class="ai-demo-section" id="ai-demo">
+        <div class="container">
+            <div class="section-header">
+                <span class="label-sm text-gradient">AI Technology Preview</span>
+                <h2 class="headline-lg">Live AI Pathology Specimen Scan</h2>
+                <p class="body-md">Experience how our real-time cellular diagnostic model segmentations identify
+                    abnormalities directly from biopsy inputs.</p>
+            </div>
+
+            <div class="ai-scanner-container">
+                <!-- Left: Scanner View Workspace -->
+                <div class="ai-workspace" id="aiWorkspace">
+                    <!-- Scanner Beam Overlay -->
+                    <div class="scanner-beam"></div>
+
+                    <!-- Microscopic Specimen Image -->
+                    <img src="assets/pathology_slide.svg" alt="Microscopic specimen slide" class="tissue-image"
+                        id="specimenImage">
+
+                    <!-- Dynamic Scanning Nodes (will reveal during scanning script) -->
+                    <div class="cell-nodes" id="cellNodes">
+                        <!-- Node 1: Normal -->
+                        <div class="cell-node" style="top: 25%; left: 20%;">
+                            <div class="cell-tooltip">Cell 01: Normal</div>
+                        </div>
+                        <!-- Node 2: Normal -->
+                        <div class="cell-node" style="top: 35%; left: 60%;">
+                            <div class="cell-tooltip">Cell 02: Normal</div>
+                        </div>
+                        <!-- Node 3: Abnormal -->
+                        <div class="cell-node abnormal" style="top: 50%; left: 30%;">
+                            <div class="cell-tooltip">Cell 03: Anomalous (94.2%)</div>
+                        </div>
+                        <!-- Node 4: Normal -->
+                        <div class="cell-node" style="top: 15%; left: 75%;">
+                            <div class="cell-tooltip">Cell 04: Normal</div>
+                        </div>
+                        <!-- Node 5: Abnormal -->
+                        <div class="cell-node abnormal" style="top: 70%; left: 40%;">
+                            <div class="cell-tooltip">Cell 05: Anomalous (98.6%)</div>
+                        </div>
+                        <!-- Node 6: Normal -->
+                        <div class="cell-node" style="top: 60%; left: 80%;">
+                            <div class="cell-tooltip">Cell 06: Normal</div>
+                        </div>
+                        <!-- Node 7: Abnormal -->
+                        <div class="cell-node abnormal" style="top: 40%; left: 45%;">
+                            <div class="cell-tooltip">Cell 07: Anomalous (96.5%)</div>
+                        </div>
+                        <!-- Node 8: Normal -->
+                        <div class="cell-node" style="top: 80%; left: 65%;">
+                            <div class="cell-tooltip">Cell 08: Normal</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: HUD Stats & Controls -->
+                <div class="scanner-hud glass-card">
+                    <div>
+                        <h3 class="headline-md" style="margin-bottom: 24px; color: #fff;">Diagnostic Console</h3>
+
+                        <div class="hud-panel">
+                            <div class="hud-row">
+                                <span class="hud-label">Scan Status</span>
+                                <span class="hud-val" id="hudStatus">Ready</span>
+                            </div>
+                            <div class="hud-row">
+                                <span class="hud-label">Cells Analyzed</span>
+                                <span class="hud-val" id="hudProcessed">0 / 24</span>
+                            </div>
+                            <div class="hud-row">
+                                <span class="hud-label">AI Model Confidence</span>
+                                <span class="hud-val text-gradient" id="hudConfidence">--</span>
+                            </div>
+                            <div class="hud-row">
+                                <span class="hud-label">Critical Anomalies</span>
+                                <span class="hud-val" id="hudAnomalies">0</span>
+                            </div>
+
+                            <div class="scanner-progress-bar">
+                                <div class="scanner-progress-fill" id="scannerProgressFill"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 16px; margin-top: 24px;">
+                        <button class="btn btn-primary" id="startScanBtn" style="flex: 1;">
+                            <span class="material-icons">play_arrow</span>
+                            Start Specimen Scan
+                        </button>
+                        <button class="btn btn-secondary" id="resetScanBtn" style="flex: 1; display: none;">
+                            <span class="material-icons">refresh</span>
+                            Scan Another Specimen
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Features Section (Grid Layout) -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="label-sm text-gradient">LIMS Powerhouse</span>
+                <h2 class="headline-lg">Unified Laboratory Infrastructure</h2>
+                <p class="body-md">Engineered to streamline everything from specimen intake to billing and reporting
+                    under a single screen.</p>
+            </div>
+
+            <div class="grid-12 features-grid">
+                <!-- Feature 1: Fast Intake (Col 8) -->
+                <div class="glass-card card-big">
+                    <div class="feature-content">
+                        <div>
+                            <div class="feature-icon-wrapper bg-indigo-trans">
+                                <svg class="duotone-icon" viewBox="0 0 32 32">
+                                    <circle class="duotone-secondary" cx="16" cy="16" r="14" />
+                                    <path class="duotone-primary" d="M16 8v16M8 16h16" stroke="currentColor"
+                                        stroke-width="2.5" stroke-linecap="round" />
+                                </svg>
+                            </div>
+                            <h3 class="headline-md feature-title">Smart Registration Intake</h3>
+                            <p class="body-md feature-desc">
+                                Register patients, select diagnosis panels, and output automated labels in under 30
+                                seconds. Machine learning autofill adapts to previous laboratory templates to eliminate
+                                85% of manual typing error risks.
+                            </p>
+                        </div>
+                        <div class="feature-preview">
+                            <span class="preview-tag active">Autofill</span>
+                            <span class="preview-tag">Smart Suggestions</span>
+                            <span class="preview-tag">Instant Barcodes</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 2: WhatsApp (Col 4) -->
+                <div class="glass-card card-small">
+                    <div class="feature-content">
+                        <div>
+                            <div class="feature-icon-wrapper bg-teal-trans" style="color: var(--color-accent-teal);">
+                                <svg class="duotone-icon" viewBox="0 0 32 32">
+                                    <rect class="duotone-secondary" x="6" y="4" width="20" height="24" rx="3" />
+                                    <path class="duotone-primary" d="M11 10h10M11 16h6" stroke="currentColor"
+                                        stroke-width="2.5" stroke-linecap="round" />
+                                </svg>
+                            </div>
+                            <h3 class="headline-md feature-title" style="font-size: 20px;">Instant Delivery</h3>
+                            <p class="body-md feature-desc" style="font-size: 14px;">
+                                Bypass long queues. Deliver reports, invoices, and updates directly to patient WhatsApp
+                                numbers automatically upon doctor authorization.
+                            </p>
+                        </div>
+                        <div class="feature-preview">
+                            <span class="preview-tag active">WhatsApp API</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 3: Secure Cloud (Col 4) -->
+                <div class="glass-card card-small">
+                    <div class="feature-content">
+                        <div>
+                            <div class="feature-icon-wrapper bg-indigo-trans">
+                                <svg class="duotone-icon" viewBox="0 0 32 32">
+                                    <path class="duotone-secondary"
+                                        d="M6 14a6 6 0 0 1 12 0c0 1.2-.3 2.3-.9 3.2A5 5 0 0 1 26 18c0 2.8-2.2 5-5 5H8a6 6 0 0 1-2-9z" />
+                                    <circle class="duotone-primary" cx="16" cy="14" r="3" />
+                                </svg>
+                            </div>
+                            <h3 class="headline-md feature-title" style="font-size: 20px;">HIPAA Secure Cloud</h3>
+                            <p class="body-md feature-desc" style="font-size: 14px;">
+                                Built on fully compliant medical-grade architecture with redundancy backups, audit log
+                                tracks, and instant 99.9% clinical data availability.
+                            </p>
+                        </div>
+                        <div class="feature-preview">
+                            <span class="preview-tag active">Encryption</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 4: Financial Automation (Col 8) -->
+                <div class="glass-card card-big">
+                    <div class="feature-content">
+                        <div>
+                            <div class="feature-icon-wrapper bg-teal-trans" style="color: var(--color-accent-teal);">
+                                <svg class="duotone-icon" viewBox="0 0 32 32">
+                                    <circle class="duotone-secondary" cx="16" cy="16" r="12" />
+                                    <path class="duotone-primary" d="M12 11h8a3 3 0 0 1 0 6h-6a3 3 0 0 0 0 6h8M16 8v16"
+                                        stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+                                </svg>
+                            </div>
+                            <h3 class="headline-md feature-title">Automated Billing & Ledger</h3>
+                            <p class="body-md feature-desc">
+                                Oversee multi-branch pricing lists, resolve B2B partner ledger credits, verify patient
+                                digital transactions, and compile real-time diagnostic performance metrics without
+                                relying on third-party accounting modules.
+                            </p>
+                        </div>
+                        <div class="feature-preview">
+                            <span class="preview-tag active">B2B Ledgers</span>
+                            <span class="preview-tag">Multi-Price-List</span>
+                            <span class="preview-tag">Tax Automation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Testimonials Section (Infinite Loop Marquee) -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="label-sm text-gradient">Testimonials</span>
+                <h2 class="headline-lg">Endorsed by Clinical Experts</h2>
+                <p class="body-md">Hear how laboratory managers and chief pathologists are scaling operations with
+                    Anido.</p>
+            </div>
+        </div>
+
+        <div class="testimonials-track-container">
+            <div class="testimonials-track">
+                <!-- Card 1 -->
+                <div class="glass-card testimonial-card">
+                    <div class="stars-row">
+                        <span class="material-icons">star</span>
+                        <span class="material-icons">star</span>
+                        <span class="material-icons">star</span>
+                        <span class="material-icons">star</span>
+                        <span class="material-icons">star</span>
+                    </div>
+                    <p class="testimonial-quote">"The automated AI cellular segmentation cut our cytology slide
+                        turnaround time by nearly 40%. An absolute game-changer for scale."</p>
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">SC</div>
+                        <div>
+                            <p class="reviewer-name">Dr. Sarah Chen</p>
+                            <p class="reviewer-role">Lab Director at BioPath Centers</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="glass-card testimonial-card">
+                    <div class="stars-row">
+                        <span class="material-icons">star</span>
+                        <span class="material-icons">star</span>
+                        <span class="material-icons">star</span>
+                        <span class="material-icons">star</span>
+                        <span class="material-icons">star</span>
+                    </div>
+                    <p class="testimonial-quote">"Direct WhatsApp reporting reduced inbound patients calling for updates
+                        to zero. Support is incredibly fast and migration was seamless."</p>
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">RK</div>
+                        <div>
+                            <p class="reviewer-name">Rajesh Kumar</p>
+                            <p class="reviewer-role">Operations Lead, City Diagnostics</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="glass-card testimonial-card">
+                    <div class="stars-row">
+                        <span class="material-icons">star</span>
+                        <span class="material-icons">star</span>
+                        <span class="material-icons">star</span>
+                        <span class="material-icons">star</span>
+                        <span class="material-icons">star</span>
+                    </div>
+                    <p class="testimonial-quote">"The ledger tools simplified our referral business. B2B payouts and
+                        price lists update automatically across all collection centers."</p>
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">EM</div>
+                        <div>
+                            <p class="reviewer-name">Elena Martinez</p>
+                            <p class="reviewer-role">Chief Pathologist, Global Health Labs</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="glass-card testimonial-card">
+                    <div class="stars-row">
+                        <span class="material-icons">star</span>
+                        <span class="material-icons">star</span>
+                        <span class="material-icons">star</span>
+                        <span class="material-icons">star</span>
+                        <span class="material-icons">star</span>
+                    </div>
+                    <p class="testimonial-quote">"Security was our prime concern. The detailed audit trails and
+                        compliance reports on Anido checked every box for hospital deployment."</p>
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">AJ</div>
+                        <div>
+                            <p class="reviewer-name">Amit Jha</p>
+                            <p class="reviewer-role">Founder, Jha Pathology Clinics</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Duplicate cards for infinite loop scroll illusion -->
+                <!-- Card 1 Duplicate -->
+                <div class="glass-card testimonial-card" aria-hidden="true">
+                    <div class="stars-row">
+                        <span class="material-icons">star</span>
+                        <span class="material-icons">star</span>
+                        <span class="material-icons">star</span>
+                        <span class="material-icons">star</span>
+                        <span class="material-icons">star</span>
+                    </div>
+                    <p class="testimonial-quote">"The automated AI cellular segmentation cut our cytology slide
+                        turnaround time by nearly 40%. An absolute game-changer for scale."</p>
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">SC</div>
+                        <div>
+                            <p class="reviewer-name">Dr. Sarah Chen</p>
+                            <p class="reviewer-role">Lab Director at BioPath Centers</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 Duplicate -->
+                <div class="glass-card testimonial-card" aria-hidden="true">
+                    <div class="stars-row">
+                        <span class="material-icons">star</span>
+                        <span class="material-icons">star</span>
+                        <span class="material-icons">star</span>
+                        <span class="material-icons">star</span>
+                        <span class="material-icons">star</span>
+                    </div>
+                    <p class="testimonial-quote">"Direct WhatsApp reporting reduced inbound patients calling for updates
+                        to zero. Support is incredibly fast and migration was seamless."</p>
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">RK</div>
+                        <div>
+                            <p class="reviewer-name">Rajesh Kumar</p>
+                            <p class="reviewer-role">Operations Lead, City Diagnostics</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="label-sm text-gradient">Pricing plans</span>
+                <h2 class="headline-lg">Simple, scalable pricing</h2>
+                <p class="body-md">Choose the right option to start using the full platform instantly.</p>
+            </div>
+
+            <div class="pricing-cards">
+                <!-- Plan 1: Free Trial -->
+                <div class="glass-card pricing-card">
+                    <div class="plan-header">
+                        <h3>Free Trial</h3>
+                        <div class="plan-price-wrapper">
+                            <span class="plan-price">Free</span>
+                        </div>
+                        <p class="body-md" style="margin-bottom: 24px; font-size: 14px;">Enjoy all features of the software for free for 7 days.</p>
+                    </div>
+
+                    <ul class="plan-features">
+                        <li><span class="material-icons">check</span>All Features</li>
+                    </ul>
+
+                    <button class="btn btn-secondary trigger-modal" style="width: 100%;">Try for free</button>
+                </div>
+
+                <!-- Plan 2: Monthly -->
+                <div class="glass-card pricing-card popular">
+                    <div class="popular-badge">POPULAR</div>
+                    <div class="plan-header">
+                        <h3>Monthly</h3>
+                        <div class="plan-price-wrapper">
+                            <span class="plan-price">₹499</span>
+                            <span class="plan-period">/month</span>
+                        </div>
+                        <p class="body-md" style="margin-bottom: 24px; font-size: 14px;">Enjoy all features of the software in just ₹499 per month.</p>
+                    </div>
+
+                    <ul class="plan-features">
+                        <li><span class="material-icons">check</span>All Features</li>
+                    </ul>
+
+                    <button class="btn btn-primary trigger-modal" style="width: 100%;">Buy now</button>
+                </div>
+
+                <!-- Plan 3: Lifetime -->
+                <div class="glass-card pricing-card">
+                    <div class="plan-header">
+                        <h3>Lifetime</h3>
+                        <div class="plan-price-wrapper">
+                            <span class="plan-price">₹4,999</span>
+                            <span class="plan-period">/lifetime</span>
+                        </div>
+                        <p class="body-md" style="margin-bottom: 4px; font-size: 12px; color: var(--color-on-surface-variant);">
+                            <del>₹20,999 / Lifetime</del>
+                        </p>
+                        <p class="body-md" style="margin-bottom: 24px; font-size: 14px;">One-time payment with lifetime access and priority support.</p>
+                    </div>
+
+                    <ul class="plan-features">
+                        <li><span class="material-icons">check</span>All Features</li>
+                    </ul>
+
+                    <button class="btn btn-secondary trigger-modal" style="width: 100%;">Buy now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. FAQ Section -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="label-sm text-gradient">Support FAQ</span>
+                <h2 class="headline-lg">Frequently Answered Queries</h2>
+                <p class="body-md">Clear responses regarding integrations, compliance, and device setup.</p>
+            </div>
+
+            <div class="faq-list">
+                <!-- FAQ Item 1 -->
+                <div class="glass-card faq-item">
+                    <div class="faq-question">
+                        <span>How long does database migration take from our old LIMS?</span>
+                        <span class="material-icons faq-icon">add</span>
+                    </div>
+                    <div class="faq-answer">
+                        We understand database lock-in fears. Our technical migration agents transition 100% of your
+                        historical records, patient lists, and reference rates over a single weekend, guaranteeing zero
+                        laboratory downtime.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="glass-card faq-item">
+                    <div class="faq-question">
+                        <span>Is the platform HIPAA compliant for patient records storage?</span>
+                        <span class="material-icons faq-icon">add</span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes, Anido utilizes advanced AES-256 bit server encryption, complete audit trailing logs, unique
+                        operator permissions, and regular third-party vulnerability scans to exceed international HIPAA
+                        and NABL security compliance frameworks.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="glass-card faq-item">
+                    <div class="faq-question">
+                        <span>Can we link this directly to our laboratory machine hardware?</span>
+                        <span class="material-icons faq-icon">add</span>
+                    </div>
+                    <div class="faq-answer">
+                        Absolutely. Under our Enterprise tier, we deploy machine parser scripts that intercept analyzer
+                        device output ports (serial/USB/ethernet) to automatically upload laboratory numbers into the
+                        patient's record sheet without manual intervention.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Footer Section -->
+    <footer class="site-footer">
+        <div class="container footer-top">
+            <div class="footer-brand">
+                <a href="index.html" class="logo" style="margin-bottom: 20px;">
+                    <img class="footer-logo" src="assets/logo.svg" alt="Anido Logo">
+                </a>
+                <p class="body-md" style="font-size: 14px;">
+                    Empowering modern pathology laboratories with clinical-grade speed, secure records, and
+                    revolutionary AI scanning tools.
+                </p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <circle cx="17.5" cy="6.5" r="1"></circle>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="YouTube">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M23.5 6.2a3.1 3.1 0 0 0-.8-1.6 3.3 3.3 0 0 0-1.7-.8C19.3 3.5 12 3.5 12 3.5s-7.3 0-9.0.3a3.3 3.3 0 0 0-1.7.8 3.1 3.1 0 0 0-.8 1.6A32.4 32.4 0 0 0 0 12a32.4 32.4 0 0 0 .5 5.8 3.1 3.1 0 0 0 .8 1.6 3.3 3.3 0 0 0 1.7.8c1.7.3 9 .3 9 .3s7.3 0 9-.3a3.3 3.3 0 0 0 1.7-.8 3.1 3.1 0 0 0 .8-1.6A32.4 32.4 0 0 0 24 12a32.4 32.4 0 0 0-.5-5.8zM9.6 15.5V8.5l6.2 3.5-6.2 3.5z"></path>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Facebook">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z" />
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="LinkedIn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-nav-col">
+                <h4>Product</h4>
+                <ul>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-nav-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#" class="contact-trigger">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-nav-col">
+                <h4>Security</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <span>© 2026 Anido Technologies Private Limited. All rights reserved.</span>
+            <span>Made with precision for modern clinical laboratories.</span>
+        </div>
+    </footer>
+
+    <!-- 10. Booking Interactive Modal Overlay (Level 2 Glow) -->
+    <div class="modal-overlay" id="bookingModal">
+        <div class="glass-modal modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Close Modal">&times;</button>
+
+            <div class="modal-header">
+                <h3>Book Live Consultation</h3>
+                <p>Register a virtual workspace tour and custom pricing estimate.</p>
+            </div>
+
+            <!-- Booking Form -->
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label for="userName">Full Name</label>
+                    <input type="text" id="userName" class="form-input" placeholder="e.g. Dr. Ramesh Sharma" required>
+                </div>
+                <div class="form-group">
+                    <label for="userEmail">Clinical Email</label>
+                    <input type="email" id="userEmail" class="form-input" placeholder="e.g. director@apexlabs.com"
+                        required>
+                </div>
+                <div class="form-group">
+                    <label for="userLab">Laboratory Name</label>
+                    <input type="text" id="userLab" class="form-input" placeholder="e.g. Apex Diagnostics Clinic"
+                        required>
+                </div>
+                <div class="form-group">
+                    <label for="userPhone">Phone Number</label>
+                    <input type="tel" id="userPhone" class="form-input" placeholder="e.g. +91 98765 43210" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 16px;">
+                    Confirm Virtual Demo Slot
+                </button>
+            </form>
+
+            <!-- Success Message State -->
+            <div class="modal-success-state" id="modalSuccessState">
+                <div class="success-icon-wrapper">
+                    <span class="material-icons">check_circle</span>
+                </div>
+                <h4 class="headline-md" style="color: #fff; margin-bottom: 8px;">Demo Request Submitted!</h4>
+                <p class="body-md" style="font-size: 14px;">An onboarding integration specialist will reach out to
+                    schedule your laboratory tour within the next 24 business hours.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 11. Contact Popup Modal -->
+    <div class="modal-overlay" id="contactModal">
+        <div class="glass-modal modal-content">
+            <button class="modal-close" id="contactModalClose" aria-label="Close Contact Modal">&times;</button>
+
+            <div class="modal-header">
+                <h3>Contact Us</h3>
+                <p>Send us a message and our team will get back to you shortly.</p>
+            </div>
+
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="contactName">Your Name</label>
+                    <input type="text" id="contactName" class="form-input" placeholder="e.g. Dr. Priya Singh" required>
+                </div>
+                <div class="form-group">
+                    <label for="contactEmail">Email Address</label>
+                    <input type="email" id="contactEmail" class="form-input" placeholder="e.g. contact@apexlabs.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="contactMessage">Message</label>
+                    <textarea id="contactMessage" class="form-input" placeholder="How can we help you?" rows="4" required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 16px;">
+                    Send Message
+                </button>
+            </form>
+
+            <div class="modal-success-state" id="contactSuccessState">
+                <div class="success-icon-wrapper">
+                    <span class="material-icons">check_circle</span>
+                </div>
+                <h4 class="headline-md" style="color: #fff; margin-bottom: 8px;">Message Sent!</h4>
+                <p class="body-md" style="font-size: 14px;">Thank you! Our team will reply within one business day.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Link JS scripts -->
+    <script src="script.js?v=1.0.5"></script>
+</body>
+
+</html>
